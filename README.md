@@ -3,3 +3,4 @@
 | Lab | Topic | Project |
 | --- | --- | --- |
 | 8 | Custom Hooks in React Native — The Sphinx's Riddles | [lab8](lab8/) |
+| 9 | Gestures | [lab9](lab9/) |

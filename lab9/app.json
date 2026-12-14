@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Lab 9 - Chamber Lock",
+    "slug": "lab09-chamber-lock",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark"
+  }
+}
